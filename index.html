@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Villa</title>
+  <script src="script/aframe.js"></script>
+</head>
+
+<body>
+  <a-scene>
+
+    <a-assets>
+      <img id="sky" src="models/2k_stars_milky_way.jpg">
+      <a-asset-item
+        id="villa"
+        src="models/villa_compressed.glb">
+      </a-asset-item>
+    </a-assets>
+
+    <!-- Sky -->
+    <a-sky src="#sky"></a-sky>
+    
+    <!-- Camera -->
+    <a-entity position="0 3 30">
+    <a-camera></a-camera>
+    </a-entity>
+   
+    
+    
+    <!-- Villa -->
+   <a-entity gltf-model="#villa"></a-entity>
+    
+    
+      <!-- Ground -->
+          <a-plane
+            position="100 -10 100"
+            rotation="-90 0 0"
+             width="1000"
+             height="1000">
+</a-plane>
+    
+     
+
+  </a-scene>
+</body>
+</html>
